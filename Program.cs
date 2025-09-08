@@ -1,4 +1,6 @@
-﻿namespace Lab5_Alekseev_ISP_232
+﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace Lab5_Alekseev_ISP_232
 {
     internal class Program
     {
@@ -70,6 +72,10 @@
             //        break;
             //}
 
+            //Задание 11.1
+            //Console.WriteLine(IsPrime(Convert.ToInt32(Console.ReadLine())));
+            //Задание 11.2
+            //Console.WriteLine(PrintPrimesUpTo(Convert.ToInt32(Console.ReadLine())));
         }
         //Задание 1
         //static void GreetUser(string name) { Console.WriteLine($"Привет, {name}! Добро пожаловать в программу!"); }
@@ -167,5 +173,33 @@
         //static double mul(double x, double y) { return x * y; }
         //static double div(double x, double y) { return x / y; }
 
+        //Задание 11.1
+        //static bool IsPrime(int number)
+        //{
+        //    bool result = true;
+        //    for (int i = 2; i < number; i++)
+        //    {
+        //        if (number % i == 0) { result = false; break; }
+        //    }
+        //    return result;
+        //}
+        //Задание 11.2
+        //static string PrintPrimesUpTo(int n)
+        //{
+        //    string result = "";
+        //    for (int i = 2; i < n; i++)
+        //    {
+        //        int count = 0;
+        //        for (int j = 2; j < i; j++)
+        //        {
+        //            if (i % j == 0) { count++; }
+        //        }
+        //        if (count == 0)
+        //        {
+        //            result += i + "; ";
+        //        }
+        //    }
+        //    return result;
+        //}
     }
 }
