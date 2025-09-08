@@ -6,9 +6,20 @@
         {
             //Задание 1
             //string name = Console.ReadLine();
-            //hello(name);
+            //GreetUser(name);
+
+            //Задание 2
+            //int num1 = Convert.ToInt32(Console.ReadLine());
+            //int num2 = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine($"{num1} + {num2} = {AddNumbers(num1, num2)}");
         }
         //Задание 1
-        //static void hello(string name) { Console.WriteLine($"Привет, {name}! Добро пожаловать в программу!"); }
+        //static void GreetUser(string name) { Console.WriteLine($"Привет, {name}! Добро пожаловать в программу!"); }
+
+        //Задание 2
+        //static int AddNumbers(int num1, int num2) { return num1 + num2; }
+
+
+
     }
 }
