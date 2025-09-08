@@ -39,7 +39,36 @@
             //arr = ReverseArray(arr);
             //for(int i = 0; i < arr.Length; i++) { Console.Write(arr[i] + " "); }
 
-
+            //Задание 10
+            //string[] operation = { "Сложение", "Вычитание", "Умножение", "Деление" };
+            //for (int i = 0; i < operation.Length; i++)
+            //{
+            //    Console.WriteLine(operation[i]);
+            //}
+            //string option = Console.ReadLine();
+            //switch (option)
+            //{
+            //    case "Сложение":
+            //        double x_sum = double.Parse(Console.ReadLine());
+            //        double y_sum = double.Parse(Console.ReadLine());
+            //        Console.WriteLine(sum(x_sum, y_sum));
+            //        break;
+            //    case "Вычитание":
+            //        double x_dif = double.Parse(Console.ReadLine());
+            //        double y_dif = double.Parse(Console.ReadLine());
+            //        Console.WriteLine(dif(x_dif, y_dif));
+            //        break;
+            //    case "Умножение":
+            //        double x_mul = double.Parse(Console.ReadLine());
+            //        double y_mul = double.Parse(Console.ReadLine());
+            //        Console.WriteLine(mul(x_mul, y_mul));
+            //        break;
+            //    case "Деление":
+            //        double x_div = double.Parse(Console.ReadLine());
+            //        double y_div = double.Parse(Console.ReadLine());
+            //        Console.WriteLine(div(x_div, y_div));
+            //        break;
+            //}
 
         }
         //Задание 1
@@ -131,6 +160,12 @@
         //    }
         //    return array; 
         //}
+        //Задание 10
+
+        //static double sum(double x, double y) { return x + y; }
+        //static double dif(double x, double y) { return x - y; }
+        //static double mul(double x, double y) { return x * y; }
+        //static double div(double x, double y) { return x / y; }
 
     }
 }
