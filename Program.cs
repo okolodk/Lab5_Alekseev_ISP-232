@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            //Задание 1
+            //string name = Console.ReadLine();
+            //hello(name);
         }
+        //Задание 1
+        //static void hello(string name) { Console.WriteLine($"Привет, {name}! Добро пожаловать в программу!"); }
     }
 }
