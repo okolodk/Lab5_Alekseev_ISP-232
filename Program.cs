@@ -31,6 +31,10 @@
             //Задание 7
             //Console.WriteLine(GeneratePassword(Convert.ToInt32(Console.ReadLine())));
 
+            //Задание 8
+            //Console.WriteLine(IsPalindrome(Console.ReadLine()));
+
+
         }
         //Задание 1
         //static void GreetUser(string name) { Console.WriteLine($"Привет, {name}! Добро пожаловать в программу!"); }
@@ -98,6 +102,18 @@
         //    return password;
         //}
 
+        //Задание 8
+        //static bool IsPalindrome(string palindrome) {
+        //    bool result = true;
+        //    int center = palindrome.Length/2;
+        //    for (int i = 0; i < center; i++) {
+        //        if (palindrome[i] != palindrome[palindrome.Length-i-1]) {
+        //            result = false; break;
+        //        }
+        //    }
+        //    return result;
+        
+        //}
 
     }
 }
