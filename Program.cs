@@ -20,6 +20,11 @@
             //Задание 4
             //int[] arr = { 31, 12, 3, 44, 415, 65, 73 };
             //Console.WriteLine(FindMax(arr));
+
+            //Задание 5
+            //double celsius = Convert.ToDouble(Console.ReadLine());
+            //Console.WriteLine(ConvertCelsiusToFahrenheit(celsius));
+
         }
         //Задание 1
         //static void GreetUser(string name) { Console.WriteLine($"Привет, {name}! Добро пожаловать в программу!"); }
@@ -39,5 +44,8 @@
         //    }
         //    return max_el;
         //}
+
+        //Задание 5
+        //static double ConvertCelsiusToFahrenheit(double celsius) { return celsius * 9 / 5 + 32; }
     }
 }
