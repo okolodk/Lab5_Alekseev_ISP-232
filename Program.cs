@@ -34,6 +34,12 @@
             //Задание 8
             //Console.WriteLine(IsPalindrome(Console.ReadLine()));
 
+            //Задание 9
+            //int[] arr = {1, 2, 3, 4, 5, 6};
+            //arr = ReverseArray(arr);
+            //for(int i = 0; i < arr.Length; i++) { Console.Write(arr[i] + " "); }
+
+
 
         }
         //Задание 1
@@ -112,7 +118,18 @@
         //        }
         //    }
         //    return result;
-        
+
+        //}
+        //Задание 9
+        //static int[] ReverseArray(int[] array) 
+        //{
+        //    int center = array.Length / 2;
+        //    for (int i = 0; i < center; i++) { 
+        //        int el = array[i];
+        //        array[i] = array[array.Length - i - 1];
+        //        array[array.Length - i - 1] = el;
+        //    }
+        //    return array; 
         //}
 
     }
