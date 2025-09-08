@@ -28,6 +28,8 @@
             //Задание 6
             //Console.WriteLine(CountVowels(Console.ReadLine()));
 
+            //Задание 7
+            //Console.WriteLine(GeneratePassword(Convert.ToInt32(Console.ReadLine())));
 
         }
         //Задание 1
@@ -64,6 +66,36 @@
 
         //    }
         //    return count_result;
+        //}
+
+        //Задание 7
+        //static string GeneratePassword(int length)
+        //{
+        //    Random  random = new Random();
+        //    string password = "";
+        //    int[] numbers = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
+        //    string[] alphabet = {
+        //        "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+        //        "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"};
+
+        //    for (int i = 0; i < length; i++)
+        //    {
+        //        int r = random.Next(1, 10);
+        //        Console.WriteLine(r);
+        //        if (r >= 1 && r <=4 )
+        //        {
+        //            int num_r = random.Next(0, numbers.Length);
+        //            password += numbers[num_r];
+        //        }
+        //        else
+        //        {
+        //            int alf_r = random.Next(0, alphabet.Length);
+        //            password += alphabet[alf_r];
+
+        //        }
+
+        //    }
+        //    return password;
         //}
 
 
